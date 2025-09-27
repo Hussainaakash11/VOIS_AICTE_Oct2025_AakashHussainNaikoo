@@ -1,4 +1,3 @@
-markdown
 # 🏨 Airbnb Hotel Booking Analysis  
 *A Data-Driven Exploration of New York City Airbnb Listings*
 
@@ -81,7 +80,7 @@ Additional figures include:
 - Required libraries:
   ```bash
   pip install pandas numpy matplotlib seaborn plotly.express
-````
+
 
 * Download `Airbnb_Open_Data.csv` (or equivalent) and place it in the project directory.
 
@@ -113,16 +112,3 @@ This project is licensed under the [MIT License](LICENSE) — feel free to use a
 ---
 
 ### ✨ Developed with Python, Jupyter, and advanced data visualization techniques ✨
-
-```
-
----
-
-### Why this works  
-- **Badges** at the top instantly communicate tools, language, and license.  
-- **Quote-style “Goal”** gives a crisp elevator pitch.  
-- **Tables** condense insights.  
-- **Contributing + License sections** make it look like a polished open-source repo.  
-
-Would you like me to also **create a matching `CONTRIBUTING.md` file** (clear contribution steps and code style guidelines) to complement this README?
-```
