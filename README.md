@@ -1,5 +1,4 @@
-Perfect — here’s a **fully polished GitHub README template** based on your content.
-```markdown
+markdown
 # 🏨 Airbnb Hotel Booking Analysis  
 *A Data-Driven Exploration of New York City Airbnb Listings*
 
